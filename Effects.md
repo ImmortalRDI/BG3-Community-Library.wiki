@@ -1,4 +1,3 @@
-## **Effects**
 Alright! You still with me? Good. Hope you didn't give up because we've finally reached the meat and potatoes where it all starts. Before we begin, however
 
 ![Explosions?!](https://i.imgur.com/l59NIZK.png)

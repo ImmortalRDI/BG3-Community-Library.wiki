@@ -8,7 +8,7 @@ Stay tuned to learn more!
 ***
 # **Table of Contents** <!-- omit from toc -->
 1. [**Introductions**](#introductions)
-2. [**Getting Started**](#getting-started)
+2. [**Getting Started**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/Getting-Started)
    1. [**Requirements**](#requirements)
    2. [**Baldur's Gate 3**](#baldurs-gate-3)
    3. [**BG3ModManager**](#bg3modmanager)

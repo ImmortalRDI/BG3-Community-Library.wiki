@@ -21,7 +21,7 @@ Also known as VFX. You generally find these as UUIDS you attach to data nodes su
 Stay tuned to learn more!
 
 ***
-# **Table of Contents** <!-- omit from toc -->
+## **Table of Contents**
 1. [**Getting Started**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/Getting-Started)   
 2. [**Effects**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/2.-Effects)
 3. [**MultiEffectInfos**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/MultiEffectInfos)

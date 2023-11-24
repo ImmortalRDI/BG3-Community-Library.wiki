@@ -30,6 +30,8 @@ Stay tuned to learn more!
 * [**Root Templates (Cot'd)**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/4.2.-Root-Templates-(Cot'd)) 
 5. [**Merged Files**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/5.-Merged-Files)
 6. [**LSFX Files**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/6.-LSFX-Files)
+* [**LSFX Contents**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/6.1.-LSFX-Contents)
+* [**LSFX Contents**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/6.2.-LSFX-Contents-Pt.-2)
 7. [**Hot Testing**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/7.-Hot-Testing)
 8. [**Advanced Tips**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/8.-Advanced-Tips)
 9. [**Useful Resources**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/9.-Useful-Resources)

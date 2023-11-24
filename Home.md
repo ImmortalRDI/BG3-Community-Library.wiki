@@ -29,6 +29,7 @@ Stay tuned to learn more!
 4.1. [**Root Templates**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/4.-Root-Templates)
 
 4.2. [**Root Templates (Cot'd)**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/4.2.-Root-Templates-(Cot'd)) 
+
 5. [**Merged Files**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/5.-Merged-Files)
 6. [**LSFX Files**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/6.-LSFX-Files)
 * [**LSFX Effects Components**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/6.1.-LSFX-Effect-Components)

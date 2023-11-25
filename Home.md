@@ -1,4 +1,9 @@
 # Creating Custom Visual Effects
+###### Index
+- [Introductions](https://github.com/ImmortalRDI/BG3-Community-Library/wiki#introductions)
+- [Visual Effects](https://github.com/ImmortalRDI/BG3-Community-Library/wiki#visual-effects-)
+- [Table of Contents](https://github.com/ImmortalRDI/BG3-Community-Library/wiki#table-of-contents)
+
 ***
 ## **Introductions**
 It's me, ***ImmortalRD***, the Coolest Custom VFX guy around! Ok, I'm only joking, but never-the-less, I am here today to teach you how to create your very own visual effects for your spells, statuses and more. In case you're worried I lack the qualifications to teach you jack, diddly OR squat, you can find some of my work as referenced:
@@ -13,12 +18,16 @@ It's me, ***ImmortalRD***, the Coolest Custom VFX guy around! Ok, I'm only jokin
 
 Now, hopefully, you are sufficiently convinced that I might be able to help guide you through this seemingly arduous task.
 
++ [Return to Top](https://github.com/ImmortalRDI/BG3-Community-Library/wiki#introductions)
+
 ## **Visual Effects** <!-- omit from toc -->
 Also known as VFX. You generally find these as UUIDS you attach to data nodes such as `"PrepareEffect"`, `"CastEffect"`, and so on. Now, these are all things created by Larian, but did you know, you can create your very own visual styles for your spells, statuses and much more? Now...before you go all
 
 ![Not Readin' Em](https://i.imgur.com/jgZhvkd.png)
 
 Stay tuned to learn more!
+
++ [Return to Top](https://github.com/ImmortalRDI/BG3-Community-Library/wiki#introductions)
 
 ***
 ## **Table of Contents**
@@ -37,3 +46,5 @@ Stay tuned to learn more!
 7. [**Hot Testing**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/7.-Hot-Testing)
 8. [**Advanced Tips**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/8.-Advanced-Tips)
 9. [**Useful Resources**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/9.-Useful-Resources)
+
++ [Return to Top](https://github.com/ImmortalRDI/BG3-Community-Library/wiki#introductions)

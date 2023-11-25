@@ -18,7 +18,8 @@ It's me, ***ImmortalRD***, the Coolest Custom VFX guy around! Ok, I'm only jokin
 
 Now, hopefully, you are sufficiently convinced that I might be able to help guide you through this seemingly arduous task.
 
-+ [Return to Top](https://github.com/ImmortalRDI/BG3-Community-Library/wiki#introductions)
++ [Return to Top](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/Home/_edit#index)
+***
 
 ## **Visual Effects** <!-- omit from toc -->
 Also known as VFX. You generally find these as UUIDS you attach to data nodes such as `"PrepareEffect"`, `"CastEffect"`, and so on. Now, these are all things created by Larian, but did you know, you can create your very own visual styles for your spells, statuses and much more? Now...before you go all
@@ -27,8 +28,7 @@ Also known as VFX. You generally find these as UUIDS you attach to data nodes su
 
 Stay tuned to learn more!
 
-+ [Return to Top](https://github.com/ImmortalRDI/BG3-Community-Library/wiki#introductions)
-
++ [Return to Top](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/Home/_edit#index)
 ***
 ## **Table of Contents**
 1. [**Getting Started**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/Getting-Started)
@@ -47,4 +47,5 @@ Stay tuned to learn more!
 8. [**Advanced Tips**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/8.-Advanced-Tips)
 9. [**Useful Resources**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/9.-Useful-Resources)
 
-+ [Return to Top](https://github.com/ImmortalRDI/BG3-Community-Library/wiki#introductions)
++ [Return to Top](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/Home/_edit#index)
+***

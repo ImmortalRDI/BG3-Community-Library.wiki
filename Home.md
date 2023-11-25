@@ -35,14 +35,18 @@ Stay tuned to learn more!
 2. [**Effects**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/2.-Effects)
 3. [**MultiEffectInfos**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/MultiEffectInfos)
 
-4.1. [**Root Templates**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/4.1.-Root-Templates-Part-1)
+4.1. [**Root Templates**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/4.1.-Root-Templates)
 
-4.2. [**Root Templates (Cot'd)**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/4.1.-Root-Templates-Part-2) 
+4.2. [**RootTemplates Attribute ID Definitions**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/4.2.-RootTemplates-Attribute-ID-Definitions) 
 
 5. [**Merged Files**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/5.-Merged-Files)
-6. [**LSFX Files**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/6.-LSFX-Files)
-* [**LSFX Effects Components**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/6.1.-LSFX-Effect-Components)
-* [**LSFX Effects Components Properties**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/6.2.-LSFX-Effects-Components-Properties)
+
+6.1. [**LSFX Files**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/6.1.-LSFX-Files)
+
+6.2. [**LSFX Effects Components**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/6.2.-LSFX-Effect-Components)
+
+6.3. [**LSFX Effects Components Properties**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/6.3.-LSFX-Effects-Components-Properties)
+
 7. [**Hot Testing**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/7.-Hot-Testing)
 8. [**Advanced Tips**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/8.-Advanced-Tips)
 9. [**Useful Resources**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/9.-Useful-Resources)

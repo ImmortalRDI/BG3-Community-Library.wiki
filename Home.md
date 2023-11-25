@@ -48,4 +48,3 @@ Stay tuned to learn more!
 9. [**Useful Resources**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/9.-Useful-Resources)
 ***
 + [Return to Top](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/Home/_edit#index)
-***

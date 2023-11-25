@@ -31,8 +31,11 @@ Stay tuned to learn more!
 + [Return to Top](https://github.com/ImmortalRDI/BG3-Community-Library/wiki#creating-custom-visual-effects)
 ***
 ## **Table of Contents**
+
 1. [**Getting Started**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/Getting-Started)
+
 2. [**Effects**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/2.-Effects)
+
 3. [**MultiEffectInfos**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/MultiEffectInfos)
 
 4.1. [**Root Templates**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/4.1.-Root-Templates)
@@ -48,7 +51,10 @@ Stay tuned to learn more!
 6.3. [**LSFX Effects Components Properties**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/6.3.-LSFX-Effects-Components-Properties)
 
 7. [**Hot Testing**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/7.-Hot-Testing)
+
 8. [**Advanced Tips**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/8.-Advanced-Tips)
+
 9. [**Useful Resources**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/9.-Useful-Resources)
+
 ***
 + [Return to Top](https://github.com/ImmortalRDI/BG3-Community-Library/wiki#creating-custom-visual-effects)

@@ -46,6 +46,6 @@ Stay tuned to learn more!
 7. [**Hot Testing**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/7.-Hot-Testing)
 8. [**Advanced Tips**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/8.-Advanced-Tips)
 9. [**Useful Resources**](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/9.-Useful-Resources)
-
+***
 + [Return to Top](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/Home/_edit#index)
 ***
